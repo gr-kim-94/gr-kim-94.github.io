@@ -125,9 +125,9 @@ description: 수상, 대회, 봉사활동 및 기타 활동
   <div class="activity-item activity-item--static">
     <div class="activity-rank">🎓</div>
     <div class="activity-body">
-      <div class="activity-title">대기업 임원 대상 AI 실무 교육 보조강사(코치)</div>
+      <div class="activity-title">대기업 임원 대상 AI 실무 교육 실습 코치</div>
       <div class="activity-meta">2026.09 – 현재</div>
-      <div class="activity-desc">위탁 계약 기반 AI 실무 교육 보조강사(코치)</div>
+      <div class="activity-desc">위탁 계약 기반 AI 실무 교육 실습 코치</div>
     </div>
   </div>
 

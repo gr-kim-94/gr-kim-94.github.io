@@ -22,7 +22,7 @@ description: 경력 및 교육 이력
       <div class="timeline-role">대표 · 개인사업자(프리랜서)</div>
       <ul class="timeline-detail">
         <li><strong>자체 앱 개발·운영</strong> — 앱 서비스 개발 및 운영</li>
-        <li><strong>AX 보조강사(코치)</strong> — 위탁 계약 기반 대기업 임원 대상 AI 실무 교육</li>
+        <li><strong>AX 실습 코치</strong> — 위탁 계약 기반 대기업 임원 대상 AI 실무 교육</li>
       </ul>
     </div>
   </div>
