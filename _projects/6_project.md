@@ -48,3 +48,8 @@ AFNetworking · SRWebSocket · MQTTClient · GoogleMLKit · Firebase · SDWebIma
 - Lottie 이미지 플로팅 애니메이션 (아래에서 위로 벚꽃이 살랑 올라가는 효과)
 - 사이즈 · 속도 · 회전 · 방향 등 랜덤 값들의 범위를 디자이너와 커스터마이징
 - 디자인 알고리즘 문서화 후 Android 파트에 전달하여 **UI 일관성 확보**
+
+**테스트 · 연결 구조**
+
+- 로그인·회의실·일정 흐름에 단위 테스트 44개, UI 테스트 6개 구현
+- P2P → AMS 전환을 위한 이중 연결 시퀀스 설계

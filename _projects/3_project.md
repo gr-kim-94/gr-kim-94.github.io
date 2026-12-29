@@ -11,7 +11,7 @@ highlights:
   - "Xception(CNN) 대비 SwinV2(ViT) 선정 근거 실험 분석"
 outcomes:
   - "딥페이크 분류 AUC 0.832 달성 (Hecto AI Challenge 상위 11%)"
-  - "AUC +0.23 개선 (0.6064 → 0.832)"
+  - "전처리 개선과 SwinV2 적용으로 AUC 0.75 → 0.83"
 ---
 
 <span class="badge bg-secondary">Dacon</span> <span class="badge bg-warning text-dark">🏅 상위 11%</span>

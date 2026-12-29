@@ -10,7 +10,7 @@ korean_name: 김가람 # Korean name displayed in hero (optional)
 contact_note: >
 
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  AI & iOS Developer. 7년 4개월의 iOS 개발 경험과 RAG/LangGraph 기반 AI 개발.
+  AI 프로덕트 엔지니어. 7년 이상의 iOS 개발 경험과 RAG/LangGraph 기반 AI 개발.
 footer_text: >
 
 keywords: iOS developer, AI developer, Swift, LangGraph, RAG, portfolio
@@ -91,7 +91,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Garam Kim # blog_name will be displayed in your blog page
-blog_description: AI & iOS Developer
+blog_description: AI 프로덕트 엔지니어
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -189,6 +189,7 @@ exclude:
   - purgecss.config.js
   - README.md
   - readme_preview/
+  - test/
   - vendor
 keep_files:
   - CNAME

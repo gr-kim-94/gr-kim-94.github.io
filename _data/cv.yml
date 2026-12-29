@@ -1,10 +1,10 @@
 cv:
   name: 김가람 (Garam  Kim)
-  label: AI & iOS Developer
+  label: AI 프로덕트 엔지니어
   location: 대한민국
   image: ""
   summary: >
-    7년 4개월의 iOS 개발 경험과 AI 개발 역량을 보유한 개발자. SwiftUI, Combine, WebRTC 기반 앱 개발부터 RAG
+    7년 이상의 iOS 개발 경험과 AI 개발 역량을 보유한 개발자. SwiftUI, Combine, WebRTC 기반 앱 개발부터 RAG
     아키텍처, LangGraph 기반 AI 에이전트 개발까지. 사용자 경험을 최우선으로 생각하며, 팀과 함께 성장하는 것을 중요하게
     생각합니다.
 
@@ -21,7 +21,8 @@ cv:
       summary: 자체 앱 개발·운영 및 위탁 계약 AX 실습 코치
       highlights:
         - "자체 앱 서비스 개발·운영"
-        - "위탁 계약 기반 대기업 임원 대상 AI 실무 교육 실습 코치"
+        - "위탁 계약 기반 대기업 임원·리더 대상 AI 실습 코치"
+        - "중학교 AI 교육: AI 영상 제작 등 체험 수업 강사 (2026.11 ~ 2026.12)"
 
     - name: 알서포트 (Rsupport)
       location: 대한민국
@@ -104,6 +105,11 @@ cv:
       date: "2026-06"
       awarder: Kaggle
       summary: "S&P 500 일별 수익률 예측. LightGBM + EWMA + GARCH 앙상블."
+
+    - title: "[본선 진출] AX 인재전쟁 해커톤"
+      date: "2026-07"
+      awarder: AX 인재전쟁
+      summary: "마이리얼트립 트랙 참가, Codex 플러그인 개발."
 
     - title: Superstar 인증서
       date: "2017-02"
@@ -203,8 +209,8 @@ cv:
       summary: "몽골 학교로 파견되어 고등학생들에게 포토샵, PPT 교육 진행. 네트워크 이슈를 USB 대체로 해결."
 
   projects:
-    - name: Triver (서비스 종료)
-      summary: "AI 캠프 팀 프로젝트(한국 여행지 추천 서비스)를 앱 서비스로 전환해 배포. 현재 서비스 종료."
+    - name: Triver (앱 출시)
+      summary: "AI 캠프 팀 프로젝트(한국 여행지 추천 서비스)를 React Native·FastAPI 앱으로 1인 재개발해 출시, 운영 중."
       highlights:
         - "Multi-Agent RAG · LangGraph · Qdrant · FastAPI · AWS"
       startDate: "2026-09-29"
@@ -219,10 +225,10 @@ cv:
       url: https://apps.apple.com/kr/app/%EC%95%9E%EB%B0%94%EB%A5%B4%EC%97%AC%ED%96%89/id1670032524
 
     - name: 차비서 (App Store 출시)
-      summary: "차량 정비 내역 관리 및 정비 비용 통계 시각화 서비스."
+      summary: "차량별 주유·정비·비용 기록 iOS 앱. 누적 다운로드 3,500건 이상, MAU 약 1,000명 (2026.12)."
       highlights:
-        - "SwiftUI · SwiftData · Charts"
-        - "View-driven 아키텍처, @Query 매크로 실시간 데이터 동기화"
+        - "SwiftUI · SwiftData · CloudKit · GA4"
+        - "사용 데이터 분석으로 첫 기록 흐름과 연비 계산 개선"
       startDate: "2023"
       endDate: ""
       url: https://apps.apple.com/kr/app/%EC%B0%A8%EB%B9%84%EC%84%9C-%ED%8E%B8%EB%A6%AC%ED%95%98%EA%B3%A0-%EC%89%AC%EC%9A%B4-%EC%9E%90%EB%8F%99%EC%B0%A8-%EA%B4%80%EB%A6%AC/id6471874838

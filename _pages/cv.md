@@ -22,7 +22,8 @@ description: 경력 및 교육 이력
       <div class="timeline-role">대표 · 개인사업자(프리랜서)</div>
       <ul class="timeline-detail">
         <li><strong>자체 앱 개발·운영</strong> — 앱 서비스 개발 및 운영</li>
-        <li><strong>AX 실습 코치</strong> — 위탁 계약 기반 대기업 임원 대상 AI 실무 교육</li>
+        <li><strong>AX 실습 코치</strong> — 대기업 임원·리더 대상 AI 실무 교육 (위탁 계약)</li>
+        <li><strong>중학교 AI 교육</strong> — AI 영상 제작 등 체험 수업 강사 (2026.11 ~ 2026.12)</li>
       </ul>
     </div>
   </div>
@@ -38,7 +39,7 @@ description: 경력 및 교육 이력
       <div class="timeline-role">iOS Developer · 모바일개발 2팀</div>
       <ul class="timeline-detail">
         <li><strong>RFICE 가상오피스</strong> — Unity 연동, SwiftUI/Combine, MediaSoup WebRTC, Stomp WebSocket 기반 실시간 채팅 개발. 사내 베타 배포 성공.</li>
-        <li><strong>RemoteMeeting 화상회의</strong> — Objective-C → Swift 100% 마이그레이션 (TDD 기반). AI 회의록 요약 (MQTT Streaming), Lottie 리액션 애니메이션, Android 파트 UI 가이드 공유.</li>
+        <li><strong>RemoteMeeting 화상회의</strong> — Objective-C → Swift 100% 마이그레이션 (TDD 기반). AI 회의록 요약 (MQTT Streaming), Lottie 리액션 애니메이션, Android 파트 UI 가이드 공유. 단위 테스트 44개·UI 테스트 6개 구현, P2P → AMS 전환 시퀀스 설계.</li>
       </ul>
       <div class="timeline-tags">
         <span>Swift</span><span>SwiftUI</span><span>Objective-C</span><span>WebRTC</span><span>WebSocket</span><span>Combine</span>

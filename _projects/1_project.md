@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Triver — 한국 여행지 추천 서비스
-description: Multi-Agent RAG · LangGraph · Qdrant · AWS · 최종 1위 · 앱 배포 후 서비스 종료
+description: Multi-Agent RAG · LangGraph · Qdrant · AWS · 최종 1위 · 앱 출시
 img: projects/1_project.png
 importance: 1
 category: AI
@@ -12,12 +12,13 @@ highlights:
   - "AWS(EC2·RDS·S3) + GitHub Actions CI/CD, EventBridge Scheduler·CloudWatch 구축"
   - "병렬 처리·모델 최적화·SSE 적용으로 레이턴시 개선"
 outcomes:
-  - "TTFT 4~5초 단축, 전체 레이턴시 20초 → 10초 개선"
+  - "전체 응답 20초 → 10초, 첫 답변 표시 4~5초 단축"
+  - "LLM 7종 비교 후 모델 교체로 모델 TTFT 735ms → 499ms, 장소 검색 Recall 약 0.84"
   - "SK 네트웍스 FAMILY AI 캠프 최종 프로젝트 1위 (기업 참여 프로젝트 팀 우수상)"
-  - "팀 프로젝트를 앱 서비스로 전환해 2026.09.29 배포, 현재 서비스 종료"
+  - "수료 후 React Native·FastAPI 앱으로 1인 재개발해 2026.09.29 출시, 운영 중"
 ---
 
-<span class="badge bg-primary">SK 네트웍스 FAMILY AI 캠프</span> <span class="badge bg-success">🏆 최종 1위</span> <span class="badge bg-dark">서비스 종료</span>
+<span class="badge bg-primary">SK 네트웍스 FAMILY AI 캠프</span> <span class="badge bg-success">🏆 최종 1위</span> <span class="badge bg-success">앱 출시</span>
 
 **5명 (팀장/AI&Backend)** · **2개월** · Python · DBML · React
 
@@ -61,4 +62,7 @@ LangGraph · FastAPI · MySQL · Qdrant · GoogleSignIn
 
 ### 앱 서비스 전환
 
-AI 캠프 팀 프로젝트를 앱 서비스로 전환해 2026.09.29 배포했으며, 현재는 서비스를 종료했습니다.
+수료 후 같은 서비스를 React Native·FastAPI 앱으로 1인 재개발해 2026.09.29 출시했으며, 현재 운영 중입니다.
+
+- SSE 응답, 서버 권한 재검증
+- 도구 호출 최대 6회·토큰 한도 적용 및 응답 시나리오 평가
