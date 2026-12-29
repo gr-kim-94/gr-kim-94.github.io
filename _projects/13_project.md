@@ -1,43 +1,41 @@
 ---
 layout: page
 title: 펫로그
-description: 시니어펫 건강 케어 · Android · iOS · React Native · Expo · Supabase
+description: 시니어 반려동물 건강 기록 · 가입자 90명+ · React Native · Next.js · Supabase
 img: projects/13_project.png
 importance: 1
 category: 운영 프로젝트
-purpose: "시니어펫 일일 건강 기록과 추이 확인을 위한 모바일 앱 개발 및 출시"
+purpose: "노령견을 돌보며 필요했던 일상 기록을 남기고, 평소와 달라진 상태를 확인해 진료 때 전달하도록 지원"
 highlights:
-  - "Expo Router와 Supabase를 조합해 인증, 온보딩, 탭 기반 사용자 흐름을 구현"
-  - "이메일 · Google OAuth · Apple 로그인"
-  - "10개 체크인 카테고리, 캘린더 기록 조회, 펫별 데이터 관리 기능"
+  - "식사·배변·발작 등 건강 기록 15종 이상을 하나의 이벤트 모델로 설계"
+  - "최근 7일과 이전 21일의 개인 기준선을 비교하고, 기록이 부족하면 판단을 보류하는 규칙 기반 리포트"
+  - "발작·혈토·혈변·혈뇨 같은 위험 증상은 1건만 있어도 표시"
 outcomes:
-  - "안드로이드 Play Store · iOS App Store 출시 완료"
-  - "시니어펫 보호자 건강 체크리스트 관리 부담 완화"
+  - "2026.04 iOS·Android 출시"
+  - "가입자 90명 이상"
 ---
 
 <span class="badge bg-success">Play Store 출시</span> <span class="badge bg-success">App Store 출시</span> <span class="badge bg-secondary">운영 프로젝트</span>
 
-**React Native · Expo Router · Supabase**
+**React Native · Expo · Next.js · Supabase(PostgreSQL)**
 
-반려견·반려묘의 식사량, 물 섭취, 배변, 호흡수, 활동성, 수면, 약 복용, 메모를 일 단위로 기록하고 최근 추이를 확인할 수 있는 모바일 앱
-Expo Router 기반으로 iOS/Android/Web 라우팅을 구성
+시니어 반려동물 건강 기록 앱 · 1인 기획·개발·운영
 
 ---
 
 ### 핵심 구현
 
-- 이메일 로그인, 회원가입, 비밀번호 재설정, Google OAuth, Apple 로그인(iOS)
-- 체크인은 `meal`, `water`, `stool`, `urine`, `breathing`, `cough`, `activity`, `sleep`, `medicine`, `memo` 10개 카테고리를 멀티 선택으로 기록할 수 있고, 기록 화면에서 날짜별 조회 및 수정이 가능
-- 추이 화면은 최근 7·14·30일 데이터를 기준으로 식사량, 물 섭취, 호흡수를 시각화하며, 종/품종/나이/체중/기저질환을 반영한 개인화 기준을 계산
-- 설정 화면에서 반려동물 추가·수정·삭제, 로그아웃, 계정 삭제를 지원하고, 계정 삭제는 Supabase Edge Function `delete-user`로 실제 사용자와 연관 데이터를 정리
+- 이메일 로그인, Google OAuth, Apple 로그인(iOS)
+- 건강 기록을 하나의 이벤트 모델로 통합하고, 기존 테이블은 유지한 채 백필로 새 서버에 이전
+- 기록한 날이 최근 7일 중 3일, 이전 21일 중 7일 이상일 때만 평소와 비교
+- 위험도와 질환을 기준으로 우선순위를 정해 리포트 구성
 
 ---
 
-### 운영 및 품질
+### 개발 방식
 
-- Supabase 테이블은 `profiles`, `pets`, `daily_records`로 구성되며 RLS를 적용해 사용자별 데이터 접근을 제한
-- Supabase Management API 기반 SQL 마이그레이션을 실행
-- 단위 테스트와 E2E 테스트를 구성
+- 코딩 에이전트로 계획 → 계획 검토 → 구현 → 테스트 → 리뷰 순서로 진행
+- 다른 AI 모델로 코드 리뷰, Maestro로 시뮬레이터 QA
 
 ---
 

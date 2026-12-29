@@ -56,7 +56,7 @@ description: 수상, 대회, 봉사활동 및 기타 활동
       <div class="activity-title">AX 인재전쟁 — 마이리얼트립 트랙</div>
       <div class="activity-meta">본선 2026.07.18</div>
       <div class="activity-desc">
-        마이리얼트립 트랙 참가 · 예선 통과 후 본선 진출
+        Codex 플러그인 개발 · 예선 통과 후 본선 진출
       </div>
     </div>
   </div>
@@ -125,9 +125,18 @@ description: 수상, 대회, 봉사활동 및 기타 활동
   <div class="activity-item activity-item--static">
     <div class="activity-rank">🎓</div>
     <div class="activity-body">
-      <div class="activity-title">대기업 임원 대상 AI 실무 교육 실습 코치</div>
+      <div class="activity-title">대기업 임원·리더 대상 AI 실습 코치</div>
       <div class="activity-meta">2026.09 – 현재</div>
       <div class="activity-desc">위탁 계약 기반 AI 실무 교육 실습 코치</div>
+    </div>
+  </div>
+
+  <div class="activity-item activity-item--static">
+    <div class="activity-rank">🏫</div>
+    <div class="activity-body">
+      <div class="activity-title">중학교 AI 교육 강사</div>
+      <div class="activity-meta">2026.11 – 2026.12</div>
+      <div class="activity-desc">AI 영상 제작 등 체험 수업 진행</div>
     </div>
   </div>
 
